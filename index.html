@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex 问答小程序</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">AI 编程助手入门</p>
+      <h1>Codex 问答小程序</h1>
+      <p class="subtitle">输入你关于 Codex 的问题，立即获得简明答案和可执行的详细步骤。</p>
+    </section>
+
+    <section class="card" aria-labelledby="ask-title">
+      <h2 id="ask-title">向 Codex 小助手提问</h2>
+      <label for="question">你的问题</label>
+      <textarea id="question" rows="4" placeholder="例如：Codex 能帮我做什么？如何让 Codex 修改一个项目？"></textarea>
+      <div class="actions">
+        <button id="answerButton" type="button">生成答案</button>
+        <button id="clearButton" type="button" class="secondary">清空</button>
+      </div>
+    </section>
+
+    <section class="card result" aria-live="polite">
+      <h2>回答</h2>
+      <div id="answer" class="answer muted">请先输入问题，然后点击“生成答案”。</div>
+      <h3>详细步骤</h3>
+      <ol id="steps" class="steps"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
